@@ -1,0 +1,30 @@
+{
+  "name": "数字花园 · Digital Garden",
+  "short_name": "数字花园",
+  "lang": "zh-CN",
+  "id": "/studio/",
+  "start_url": "/studio/",
+  "scope": "/studio/",
+  "display": "standalone",
+  "background_color": "#fcfaff",
+  "theme_color": "#7150ac",
+  "description": "私人笔记、跨设备写作与博客发布",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
