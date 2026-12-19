@@ -1,0 +1,22 @@
+{
+  "runtime": {
+    "file": "assets/client-Dzp3KrFs.js",
+    "css": [
+      "assets/client-Dc1YgOcD.css"
+    ]
+  },
+  "articles": [
+    {
+      "note": {
+        "id": "acbb1073-8dfa-4b43-8161-5c2625de86aa",
+        "title": "欢迎来到 Digital Garden",
+        "folder": "站点",
+        "tags": [
+          "Digital Garden"
+        ]
+      },
+      "revision": 1,
+      "publishedAt": "2026-12-02T00:00:00+08:00"
+    }
+  ]
+}
